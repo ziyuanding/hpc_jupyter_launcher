@@ -1,0 +1,12 @@
+[hpc]
+host = "example.hpc.edu.us"
+user = "example_user"
+key = "C:\\Users\\you\\.ssh\\id_rsa"
+
+[slurm]
+partition = "ondemand"
+time = "02:00:00"
+mem = "16G"
+cpus = 2
+conda = "myenv"
+port = 8890
